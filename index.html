@@ -392,13 +392,13 @@ footer{padding:34px 0 52px;background:var(--green-dark);border-top:1px solid rgb
   <div class="wrap film-grid">
     <div>
       <p class="eyebrow" data-i18n="film_eye">Video</p>
-      <h2 id="film-heading" data-i18n="film_h2">Sofari in 36 Sekunden</h2>
+      <h2 id="film-heading" data-i18n="film_h2">Sofari in 42 Sekunden</h2>
       <p class="lead" data-i18n="film_lead">Zurücklehnen, Ton an: Hier siehst du die wichtigsten Werkzeuge auf einen Blick.</p>
       <img class="film-illustration" src="media/video/sofari-sofa-fernsehen-quer.webp" width="687" height="515" alt="" loading="lazy">
     </div>
     <div class="film-frame">
       <video class="film-video" id="film-video" controls playsinline preload="metadata" poster="media/video/sofari-de-poster.webp" width="720" height="1280" aria-labelledby="film-heading">
-        <source id="film-source" src="media/video/sofari-de.mp4" type="video/mp4">
+        <source id="film-source" src="media/video/sofari-de.mp4?v=planungsmodus-v13" type="video/mp4">
       </video>
       <button class="film-play" id="film-play" type="button" aria-label="Video abspielen"></button>
     </div>
@@ -596,8 +596,8 @@ var CONFIG = {
   githubUrl:    "https://github.com/xaver-dev",
   mail:         "kontakt@sofari.app",
   film: {
-    de: {src:"media/video/sofari-de.mp4",poster:"media/video/sofari-de-poster.webp"},
-    en: {src:"media/video/sofari-en.mp4",poster:"media/video/sofari-en-poster.webp"}
+    de: {src:"media/video/sofari-de.mp4?v=planungsmodus-v13",poster:"media/video/sofari-de-poster.webp"},
+    en: {src:"media/video/sofari-en.mp4?v=planungsmodus-v13",poster:"media/video/sofari-en-poster.webp"}
   },
   tools: [
     {key:"moebel", de:{h:"Möbel im Raum ansehen",p:"Maßstabsgetreu ins Raumfoto – ausgewählte sogar in AR",img:"moebel.webp"}, en:{h:"See furniture in your room",p:"True to scale in your photo – selected pieces in AR",img:"moebel-en.webp"}},
@@ -627,7 +627,7 @@ var I18N={
     hero_lead:"Photograph your room and drop furniture straight into it. See instantly whether the sofa, the wardrobe or the lamp really fits — in size, colour and style. Or let the AI furnish the whole room in your style.",
     cta_store:"View on Google Play", cta_demo:"Try it in your browser",
     scrollhint:"Scroll to search",
-    film_eye:"Video", film_h2:"Sofari in 36 seconds",
+    film_eye:"Video", film_h2:"Sofari in 42 seconds",
     film_lead:"Sit back, sound on: here are the most important tools at a glance.",
     film_play:"Play video",
     tools_eye:"The app", tools_h2:"Seven tools for furnishing your home",
